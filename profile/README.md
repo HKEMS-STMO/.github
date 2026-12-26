@@ -1,5 +1,8 @@
 ## 欢迎访问 海口实验中学科技社 的 GitHub 组织 👋
 
+> [!TIP]
+> 近期我们即将筹备一些工作，敬请期待~
+
 <!--
 
 **Here are some ideas to get you started:**
